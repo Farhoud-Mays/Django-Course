@@ -1,0 +1,27 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+nav{
+    background-color: #8FB3DA;
+    margin:1px 3px 0 0;
+    padding: 15px 90px;
+    display: flex;
+    gap: 50%;
+    align-items: center;
+}
+
+h1{
+    color:rgb(255, 255, 255);
+    font-family: "Comic Sans MS", cursive;  
+}
+
+#navbar{
+    display: flex;
+    list-style: none;
+    gap: 20%;
+    color: rgb(255, 255, 255);
+    font-family: "Comic Sans MS", cursive;
+    font-size: 20px;
+}
