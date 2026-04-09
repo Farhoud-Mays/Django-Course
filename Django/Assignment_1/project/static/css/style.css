@@ -1,0 +1,13 @@
+body{
+    background-color: brown;
+}
+
+.box_1{
+    font-family: Arial;
+    text-align: center;
+    width: 200px;
+    height: 100px;
+    margin: 20px;
+    padding: 10px;
+    border: 2px solid black;
+    }

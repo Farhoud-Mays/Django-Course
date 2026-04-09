@@ -1,0 +1,33 @@
+<div>
+<form action="/result" method="POST">
+    {% csrf_token %}
+
+    <label for="name">Your name:</label>
+    <input type="text" id="name" name="name">
+    <br><br>
+
+    <label for="dojo_location">Dojo Location:</label>
+    <select id="dojo_location" name="dojo_location">
+        <option value="Jerusalem">Jerusalem</option>
+        <option value="Ramallah">Ramallah</option>
+        <option value="Bethlehem">Bethlehem</option>
+    </select>
+    <br><br>
+
+    <label for="favorite_language">Favorite Language:</label>
+    <select id="favorite_language" name="favorite_language">
+        <option value="Python">Python</option>
+        <option value="CSS">CSS</option>
+        <option value="Java">Java</option>
+    </select>
+    <br><br>
+
+    <label for="notes">Comment (optional):</label>
+    <br>
+
+    <textarea id="notes" name="notes" rows="5" cols="40"></textarea>
+    <br><br>
+
+    <input type="submit" value="Button">
+</form>
+</div>

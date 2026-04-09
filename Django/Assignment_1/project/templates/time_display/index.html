@@ -1,0 +1,17 @@
+{% load static %} 
+<link rel="stylesheet" href="{% static 'css/style.css' %}"/>
+
+<div class='box_1'>
+    <p>The current time and date: </p>
+</div>
+
+<div class='box_2'>
+    <div>
+        {{date}}
+    </div>
+    <div>
+        {{time}}
+    </div>
+    {% comment %} <p> {{date}}</p>
+    <p>{{time}}</p> {% endcomment %}
+</div>
