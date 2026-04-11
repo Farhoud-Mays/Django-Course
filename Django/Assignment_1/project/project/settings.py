@@ -31,6 +31,7 @@ ALLOWED_HOSTS = []
 # Application definition
 
 INSTALLED_APPS = [
+    'session.apps.SessionConfig',
     'dojo_survey.apps.DojoSurveyConfig',
     'time_display.apps.TimeDisplayConfig',
     'blogs.apps.BlogsConfig',

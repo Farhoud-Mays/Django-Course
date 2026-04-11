@@ -22,4 +22,5 @@ urlpatterns = [
     path('', include('blogs.urls')),
     path('', include('time_display.urls')),
     path('', include('dojo_survey.urls')),
+    path('', include('session.urls')),
 ]
